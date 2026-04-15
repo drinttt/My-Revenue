@@ -8,7 +8,7 @@ function MainLayout() {
       <Sidebar />
 
       <div style={{ flex: 1 }}>
-        <Navbar />
+        {/* <Navbar /> */}
         <div style={{ padding: "20px" }}>
           <Outlet />
         </div>
